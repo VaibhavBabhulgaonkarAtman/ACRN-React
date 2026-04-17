@@ -13,7 +13,7 @@ p {line-height: 1.4;}
 .container {padding: 0 15px;margin: 0;margin: 0 auto;max-width: 1440px;width: 100%;}
 
 /*===== Login Page =====*/
-.login-page {background: url("../img/login/login-bg.png") no-repeat center center/cover;}
+.login-page {background: url("/img/login/login-bg.png") no-repeat center center/cover;}
 .login-page .container {display: flex;align-items: center;justify-content: center;min-height: 100vh;}
 .login-wrap {max-width: 450px;width: 100%;padding: 30px;background-color: #FFF;border-radius: 6px;overflow: hidden;box-shadow: 9px 17px 10.9px 0px rgba(0, 0, 0, 0.15);}
 .login-wrap .logo-wrap {max-width: 250px;width: 100%;height: auto;margin: 0 auto;margin-bottom: 25px;}
@@ -50,7 +50,7 @@ p {line-height: 1.4;}
 .header-top .right-content .date-wrap span.month {}
 .header-top .right-content .date-wrap span.date {}
 .header-top .right-content .date-wrap span.year {}
-.header-top .right-content .notification-wrap {display: inline-block;vertical-align: middle;position: relative;width: 24px;height: 24px;background: url(../img/notification.png) no-repeat center center / cover;margin: 0px 15px;}
+.header-top .right-content .notification-wrap {display: inline-block;vertical-align: middle;position: relative;width: 24px;height: 24px;background: url(/img/notification.png) no-repeat center center / cover;margin: 0px 15px;}
 .header-top .right-content .notification-wrap span.count {position: absolute;top: -13px;background-color: #EB4335;color: #FFF;font-size: 10px;padding: 5px;font-weight: 600;border-radius: 50%;right: -6px;}
 .header-top .right-content .selfProfile-wrap {display: inline-block;vertical-align: middle;}
 .header-top .right-content .selfProfile-wrap .profile-pic {display: inline-block;vertical-align: middle;margin-right: 8px;color: #000;font-size: 14px;font-weight: 600;background-color: rgba(228, 108, 48, 0.2);padding: 15px;border-radius: 50%;align-items: center;}
