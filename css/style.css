@@ -1,0 +1,115 @@
+* {box-sizing: border-box;}
+body,div,section,article,h1,h2,h3,h4,h5,h6,p,span,a,ol,ul,li,a,button {margin:0;padding: 0;font-family: "Inter",sans-serif;}
+body {background-color: #F7F7F7;}
+ol,ul,li {list-style: none;}
+a,button {text-decoration: none;outline: none;border: none;cursor: pointer;}
+p {line-height: 1.4;}
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.container {padding: 0 15px;margin: 0;margin: 0 auto;max-width: 1440px;width: 100%;}
+
+/*===== Login Page =====*/
+.login-page {background: url("../img/login/login-bg.png") no-repeat center center/cover;}
+.login-page .container {display: flex;align-items: center;justify-content: center;min-height: 100vh;}
+.login-wrap {max-width: 450px;width: 100%;padding: 30px;background-color: #FFF;border-radius: 6px;overflow: hidden;box-shadow: 9px 17px 10.9px 0px rgba(0, 0, 0, 0.15);}
+.login-wrap .logo-wrap {max-width: 250px;width: 100%;height: auto;margin: 0 auto;margin-bottom: 25px;}
+.login-wrap .logo-wrap img {width: 100%;height: auto;}
+.welcome-wrap {text-align: center;margin-bottom: 30px;}
+.welcome-wrap h1 {font-size: 24px;font-weight: 600;margin-bottom: 10px;}
+.welcome-wrap p {font-size: 14px;font-weight: 400;color: #475467;}
+.login-form {}
+.login-form form {}
+.login-form form .input-wrap {text-align: left;margin-bottom: 20px;}
+.login-form form .input-wrap label {display: block;font-size: 14px;font-weight: 500;margin-bottom: 5px;}
+.login-form form .input-wrap input {width: 100%;padding: 10px 15px;border: 1px solid #D0D5DD;outline: none;border-radius: 4px;color: #667085;font-size: 14px;font-weight: 400;}
+.login-form form button.login {display: inline-block;text-align: center;width: 100%;background-color: #025BDE;border-radius: 6px;box-shadow: 0px -1px 0px 0px rgba(0, 40, 99, 1) inset;font-size: 16px;color: #FFF;font-weight: 600;padding: 10px 20px;margin-bottom: 15px;}
+.login-form form button.google-signin {border: 1px solid rgba(208, 213, 221, 1);background-color: transparent;display: inline-block;width: 100%;text-align: center;padding: 10px 20px;border-radius: 6px;font-size: 14px;font-weight: 600;}
+.login-form form button.google-signin img {display: inline-block;vertical-align: middle;margin-right: 10px;}
+
+
+/*===== Headeer Code Starts Here =====*/
+.header-wrap {box-shadow: 0px 4px 8.1px 0px rgba(0, 0, 0, 0.1);border-bottom: 0.8px solid rgba(0, 0, 0, 0.1);background-color: #FFF;}
+.header-top {display: flex;flex-wrap: wrap;justify-content: space-between;align-items: center;gap: 20px;border-bottom: 1px solid rgba(0, 0, 0, 0.2);padding:15px 0px}
+.header-top .left-content {}
+.header-top .left-content .logo-wrap {display: inline-block;vertical-align: middle;}
+.header-top .left-content .logo-wrap a {display: inline-block;max-width: 150px;width: 100%;}
+.header-top .left-content .logo-wrap a img {width: 100%;height: auto;}
+.header-top .left-content .welcome-comm-wrap {display: inline-block;vertical-align: middle;padding: 0px 15px;position: relative;}
+.header-top .left-content .welcome-comm-wrap h2 {font-size: 18px;font-weight: 700;}
+.header-top .left-content .welcome-comm-wrap span {font-size: 12px;font-weight: 400;color: #717182;}
+.header-top .left-content .welcome-comm-wrap span:before {content: "";position: absolute;left: 0;top: 0;background-color: #e6e6e6;width: 2px;height: 100%;}
+.header-top .globalSearch-wrap {max-width: 450px;width: 100%;border: 1px solid rgba(134, 146, 166, 0.2);border-radius: 6px;padding: 13px 10px;}
+.header-top .globalSearch-wrap input {border: none;max-width: 400px;width: 100%;display: inline-block;outline: none;font-size: 14px;font-weight: 400;color: #8692A6;display: inline-block;vertical-align: middle;}
+.header-top .globalSearch-wrap button {display: inline-block;vertical-align: middle;}
+.header-top .right-content {}
+.header-top .right-content .date-wrap {display: inline-block;vertical-align: middle;font-size: 14px;font-weight: 600;color: #3B3E45;}
+.header-top .right-content .date-wrap span.month {}
+.header-top .right-content .date-wrap span.date {}
+.header-top .right-content .date-wrap span.year {}
+.header-top .right-content .notification-wrap {display: inline-block;vertical-align: middle;position: relative;width: 24px;height: 24px;background: url(../img/notification.png) no-repeat center center / cover;margin: 0px 15px;}
+.header-top .right-content .notification-wrap span.count {position: absolute;top: -13px;background-color: #EB4335;color: #FFF;font-size: 10px;padding: 5px;font-weight: 600;border-radius: 50%;right: -6px;}
+.header-top .right-content .selfProfile-wrap {display: inline-block;vertical-align: middle;}
+.header-top .right-content .selfProfile-wrap .profile-pic {display: inline-block;vertical-align: middle;margin-right: 8px;color: #000;font-size: 14px;font-weight: 600;background-color: rgba(228, 108, 48, 0.2);padding: 15px;border-radius: 50%;align-items: center;}
+.header-top .right-content .selfProfile-wrap .profile-pic span.fname {}
+.header-top .right-content .selfProfile-wrap .profile-pic span.lname {}
+.header-top .right-content .profile {display: inline-block;vertical-align: middle;}
+.header-top .right-content .profile h3 {font-size: 14px;font-weight: 600;color: #333333;}
+.header-top .right-content .profile span {font-size: 11px;font-weight: 400;color: #9C9C9C;}
+.header-bottom {}
+.header-bottom ul.header-nav {padding: 15px 0px;}
+.header-bottom ul.header-nav li {display: inline-block;padding: 0px 15px;}
+.header-bottom ul.header-nav li a {font-size: 12px;font-weight: 400;color: #7A7A7A;display: inline-block;}
+.header-bottom ul.header-nav li a.active {color: #000;font-weight: 700;}
+
+/*===== Side Navigation Starts Here =====*/
+aside {display: inline-block;}
+ul.side-nav {max-width: 65px;background-color: #FFF;width: 100%;padding: 16px 15px;text-align: center;height: calc(100vh - 128px);}
+ul.side-nav li {display: inline-block;margin-bottom: 20px;}
+ul.side-nav li a {display: inline-block;max-width: 28px;width: 100%;}
+ul.side-nav li a img {width: 100%;height: auto;}
+
+/*===== Dashboard Changing Body Starts Here =====*/
+.changing-body {display: inline-block;max-width: calc(90% - 0px);width: 100%;vertical-align: top;margin: 30px 0px 0px 30px;}
+ul.dash-tabs {}
+ul.dash-tabs li {background-color: #FFF;display: inline-block;padding: 15px 15px;border: 1px solid rgba(0, 0, 0, 0.1);border-radius: 12px 12px 0px 0px;color: #000;font-weight: 700;font-size: 12px;cursor: pointer;}
+ul.dash-tabs li.active {background-color: #EF8037;color: #FFF;}
+.dashboard {background-color: #FFF;padding: 15px;box-shadow: 0px 0px 10px 0px #0000001A;margin-bottom: 40px;}
+.dashboard .info-section {display: flex;flex-wrap: wrap;justify-content: space-between;align-items: center;border-bottom: 1px solid rgba(0, 0, 0, 0.1);margin-bottom: 30px;padding-bottom: 15px;}
+.dashboard .info-section .left-side {}
+.dashboard .info-section .left-side .intro {display: inline-block;vertical-align: middle;max-width: 250px;position: relative;overflow: hidden;margin-right: 15px;padding-right: 15px;}
+.dashboard .info-section .left-side .intro:after {content: "";background-color: rgba(0, 0, 0, 0.12);width: 1px;height: 100%;position: absolute;top: 0;right: 0;}
+.dashboard .info-section .left-side .intro h2 {font-size: 18px;color: #000;font-weight: 700;line-height: 1.4;}
+.dashboard .info-section .left-side .intro p {font-size: 10px;font-weight: 400;color: #000;margin-top: 5px;}
+.dashboard .info-section .left-side .viewing-person {display: inline-block;vertical-align: middle;max-width: 180px;}
+.dashboard .info-section .left-side .viewing-person p {font-size: 11px;font-weight: 400;color: #000;}
+.dashboard .info-section .left-side .viewing-person p span.viewerDate-time {}
+.dashboard .info-section .left-side .viewing-person p span.viewer-name {}
+.dashboard .info-section ul.right-side {display: inline-block;vertical-align: middle;}
+.dashboard .info-section ul.right-side li {display: inline-block;vertical-align: middle;border: 1px solid rgba(0, 0, 0, 0.07);border-radius: 6px;margin: 0px 5px;box-shadow: 0px -1px 0px 0px rgba(0, 0, 0, 0.1) inset;box-shadow: 0px 1px 3px 0px rgba(11, 19, 36, 0.1);}
+.dashboard .info-section ul.right-side li a {display: inline-block;width: 100%;font-size: 11px;font-weight: 400;padding: 10px 10px;}
+.dashboard .info-section ul.right-side li a img {width: 100%;height: auto;max-width: 18px;}
+.info-data {margin-bottom: 30px;}
+.info-data ul.num-data {display: flex;flex-wrap: wrap;justify-content: space-between;align-items: flex-start;gap: 15px;}
+.info-data ul.num-data li {max-width: calc(16.66% - 13px);width: 100%;box-shadow: 0px 1px 3px 0px rgba(225, 246, 255, 0.1);box-shadow: 0px -1px 0px 0px rgba(225, 246, 255, 0.1) inset;border: 1px solid #C6E4FF;border-radius: 6px;padding: 10px 15px;background-color: #F4FAFF;position: relative;}
+.info-data ul.num-data li p {font-size: 11px;font-weight: 700;color: #000;margin-bottom: 10px;min-height: 24px;}
+.info-data ul.num-data li span.numbers {font-size: 40px;font-weight: 700;color: #0D70FF;}
+.info-data ul.num-data li span.query {position: absolute;bottom: 5px;right: 5px;}
+.info-data ul.num-data li span.query img {}
+.outcomes {}
+.outcomes h3 {font-size: 16px;font-weight: 700;color: rgba(0, 0, 0, 0.6);margin-bottom: 20px;}
+.outcomes .outcomes-table {}
+.outcomes .outcomes-table table {width: 100%;border: 1px solid #EAECF0;border-radius: 10px 10px 0px 0px;overflow: hidden;}
+.outcomes .outcomes-table table thead {}
+.outcomes .outcomes-table table thead tr {}
+.outcomes .outcomes-table table thead tr th {background-color: #F9FAFB;padding: 13px 10px;margin: 0;text-align: center;font-size: 11px;font-weight: 600;color: #475467;text-transform: uppercase;border: 1px solid #EAECF0;}
+.outcomes .outcomes-table table tbody {}
+.outcomes .outcomes-table table tbody tr {transition: all 0s ease-in-out;background-color: #FFF;}
+.outcomes .outcomes-table table tbody tr:not(:first-child):hover {transition: all 0s ease-in-out;background-color: rgba(246, 217, 217, 0.3);}
+.outcomes .outcomes-table table tbody tr:not(:first-child) td:hover {transition: all 0s ease-in-out;background-color: rgba(246, 217, 217, 1);}
+.outcomes .outcomes-table table tbody tr td {padding: 10px;border: 1px solid #EAECF0;font-size: 13px;font-weight: 400;color: #475467;}
+.outcomes .outcomes-table table tbody tr td:not(:first-child) {text-align: right;}
+.outcomes .outcomes-table table tbody tr td input {width: 100%;border: 1px solid #D2D5DA;border-radius: 6px;outline: none;padding: 5px 10px;}
